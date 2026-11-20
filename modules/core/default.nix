@@ -10,7 +10,7 @@
   networking.networkmanager.enable = true;
   zramSwap.enable = true;
 
-  # External drivers
+  # External drives
   services.udisks2.enable = true;
   boot.supportedFilesystems = [ "ntfs" ];
 }

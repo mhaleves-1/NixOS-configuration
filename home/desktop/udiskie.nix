@@ -1,3 +1,4 @@
+{ config, ... }:
 {
   services.udiskie = {
     enable = true;
@@ -5,4 +6,6 @@
     notify = false;
     tray = "never";
   };
+
+  home.packages = [ config.services.udiskie.package ];
 }
